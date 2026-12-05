@@ -23,6 +23,7 @@ Berikut daftar dokumen PDF:
 - [4. Menggambar Plot 3D dengan EMT](<PDF/4.%20Menggambar%20Plot%203D%20dengan%20EMT.pdf>)
 - [5. Kalkulus dengan EMT](<PDF/5.%20Kalkulus%20dengan%20EMT.pdf>)
 - [6. Visualisasi dan Perhitungan Geometri dengan EMT](PDF/6.%20Visualisasi%20dan%20Perhitungan%20Geometri%20dengan%20EMT.pdf)
+- [7. EMT untuk Statistika](PDF/7.%20EMT%20untuk%20Statistika.pdf)
 
 ## Perangkat Lunak
 
